@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="lordwan" width="100%" />
+  <img src="lordwan-banner-dark.png" alt="lordwan" width="100%" />
 </p>
 
 <h1 align="center">Kaan Yıldız</h1>
