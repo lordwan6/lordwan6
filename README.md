@@ -16,7 +16,7 @@
 
 ### About
 
-I'm a high school student who builds at the intersection of hardware and software, from custom PCBs and microcontroller firmware to computer vision, web dashboards and mobile apps. I like taking an idea all the way from schematic to a working prototype.
+I'm a high school student. I build hardware and the software that goes with it: custom PCBs, microcontroller firmware, computer vision, web dashboards and mobile apps.
 
 Currently preparing my hardware projects for open source and going deeper into ESP-IDF and edge AI.
 
