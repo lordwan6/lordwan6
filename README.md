@@ -68,14 +68,19 @@ Currently preparing my hardware projects for open source and going deeper into E
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>SafeTrix</h4>
+      <p>Smart safety helmet that detects gas, heat, darkness and obstacles and reacts on its own: cooling fan, head lamp, gas alarm and motorized safety glasses. Streams live sensor data to a web dashboard. All electronics fit inside the helmet without drilling the shell.</p>
+      <p><b>Built with:</b> Arduino, C++, Bluetooth, JavaScript (Web Serial)</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Handheld Game Console</h4>
+      <p>A handheld console built from scratch, with a custom PCB and a 3D-modeled enclosure.</p>
+      <p><b>Built with:</b> KiCad, Fusion 360</p>
+    </td>
+  </tr>
 </table>
-
-#### Hardware
-
-| Project | Description | Built with |
-| --- | --- | --- |
-| **SafeTrix** | Smart safety helmet that detects gas, heat, darkness and obstacles and reacts on its own: cooling fan, head lamp, gas alarm and motorized safety glasses. Streams live sensor data to a web dashboard. All electronics fit inside the helmet without drilling the shell. | Arduino, C++, Bluetooth, JavaScript (Web Serial) |
-| **Handheld Game Console** | A handheld console built from scratch, with a custom PCB and a 3D-modeled enclosure. | KiCad, Fusion 360 |
 
 <sub>Hardware repositories are being prepared and will be published here.</sub>
 
