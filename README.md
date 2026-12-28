@@ -28,7 +28,7 @@ Currently preparing my hardware projects for open source and going deeper into E
         <img src="images/beyond-words-cover.png" width="100%" alt="Beyond Words cover: English idioms by meaning, not word for word, next to three phone screens of the app" />
       </a>
       <h4><a href="https://github.com/lordwan6/beyond-words">Beyond Words</a></h4>
-      <p>Teaches Turkish students 50 everyday English expressions by meaning, through ten short stories. Its sentence checker explains in Turkish what went wrong when a sentence is translated word for word. It is built on fixed rules, with no AI model and no server, and works offline.</p>
+      <p>Teaches Turkish students 50 everyday English expressions by meaning, through ten short stories. Its sentence checker explains in Turkish what went wrong when a sentence is translated word for word. It is built on fixed rules, needs no server and works offline.</p>
       <p><b>Built with:</b> JavaScript, HTML, CSS, PWA, Firebase</p>
       <p><a href="https://beyond-words-tr.web.app">Live app</a> · <a href="https://github.com/lordwan6/beyond-words">Code</a></p>
     </td>
