@@ -23,6 +23,17 @@ Currently preparing my hardware projects for open source and going deeper into E
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/lordwan6/sandmaw">
+        <img src="images/sandmaw-cover.jpg" width="100%" alt="Sandmaw cover: a small rider pulls a heavy chain on the back of a mountain-sized sand creature under a pale moon" />
+      </a>
+      <h4><a href="https://github.com/lordwan6/sandmaw">Sandmaw</a></h4>
+      <p>A single-player 3D arena game for the browser. You ride a mountain-sized creature that never stops, steer it by pulling its shell plates with chains, dive under the dunes and make rivals crash into your body. The sand, the body physics and every sound are generated in code. In English and Turkish.</p>
+      <p><b>Built with:</b> JavaScript, Three.js, Web Audio, Blender (Python)</p>
+      <p><a href="https://github.com/lordwan6/sandmaw">Code</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/lordwan6/beyond-words">
         <img src="images/beyond-words-cover.png" width="100%" alt="Beyond Words cover: English idioms by meaning, not word for word, next to three phone screens of the app" />
@@ -66,7 +77,7 @@ Currently preparing my hardware projects for open source and going deeper into E
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,cs,py,ts,js,php,arduino,raspberrypi,firebase,supabase,vscode,git&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,py,ts,js,php,threejs,arduino,raspberrypi,firebase,supabase,blender,vscode,git&perline=14" alt="Tech stack" />
 </p>
 
 | Area | Technologies |
@@ -75,6 +86,7 @@ Currently preparing my hardware projects for open source and going deeper into E
 | **Embedded & IoT** | ESP32, Arduino, Raspberry Pi, Wi-Fi, Bluetooth & BLE |
 | **Computer Vision** | OpenCV, YOLO |
 | **Web, Mobile & Backend** | Web dashboards, Web Serial API, mobile apps, server and database development |
+| **Games & 3D** | Three.js, WebGL, Blender |
 | **Cloud** | Firebase, Supabase |
 | **Hardware Design** | KiCad, Fusion 360 |
 | **Tools** | VS Code, Git |
