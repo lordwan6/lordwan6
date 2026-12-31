@@ -25,10 +25,10 @@ Currently preparing my hardware projects for open source and going deeper into E
   <tr>
     <td colspan="2" valign="top">
       <a href="https://github.com/lordwan6/sandmaw">
-        <img src="images/sandmaw-cover.jpg" width="100%" alt="Sandmaw cover: a small rider pulls a heavy chain on the back of a mountain-sized sand creature under a pale moon" />
+        <img src="images/sandmaw-cover.jpg" width="100%" alt="Sandmaw cover: a small rider pulls a black rope hooked into a shell plate on the back of a mountain-sized sand creature" />
       </a>
       <h4><a href="https://github.com/lordwan6/sandmaw">Sandmaw</a></h4>
-      <p>A single-player 3D arena game for the browser. You ride a mountain-sized creature that never stops, steer it by pulling its shell plates with chains, dive under the dunes and make rivals crash into your body. The sand, the body physics and every sound are generated in code. In English and Turkish.</p>
+      <p>A single-player 3D arena game for the browser. You ride a mountain-sized creature that never stops, steer it by pulling its shell plates with hooked ropes, dive under the dunes and make rivals crash into your body. The sand, the body physics and every sound are generated in code. In English and Turkish.</p>
       <p><b>Built with:</b> JavaScript, Three.js, Web Audio, Blender (Python)</p>
       <p><a href="https://github.com/lordwan6/sandmaw">Code</a></p>
     </td>
